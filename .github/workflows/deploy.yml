@@ -37,4 +37,5 @@ jobs:
           source: ".output/public/*"
           target: ${{ secrets.DEPLOY_PATH }}
           strip_components: 2
-          rm: true
+          # Merge into public_html: /nakladnye-kaspi/ keeps its PHP API and assets.
+          rm: false
