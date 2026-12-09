@@ -44,7 +44,7 @@ export interface PillarPageContent {
 export const kaspiBotPage: PillarPageContent = {
   path: '/kaspi-bot/',
   title: 'Каспи бот для Kaspi.kz: демпинг и автоснижение цен | Quantum',
-  description: 'Каспи бот Quantum снижает и повышает цены на Kaspi.kz по вашим правилам: минимум, шаг, предзаказ. Подключение за несколько минут, 3 дня бесплатно.',
+  description: 'Каспи бот Quantum снижает и повышает цены на Kaspi.kz по вашим правилам: минимум, шаг, предзаказ. От 19 990 ₸/мес, 3 дня бесплатно.',
   eyebrow: 'Гид',
   h1: 'Каспи бот для Kaspi.kz: как настроить демпинг и автоснижение',
   h1Accent: 'Каспи бот',

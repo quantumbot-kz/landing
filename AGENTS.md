@@ -31,3 +31,10 @@ Do **not** load every skill at once. Overlapping taste skills fight each other a
 
 - `vercel-react-best-practices` and other React/Next skills - wrong stack (Nuxt/Vue).
 - Style-locked packs (`high-end-visual-design`, `industrial-brutalist-ui`, `minimalist-ui`) - install only after the brand direction is chosen.
+
+## Deploy
+
+- Pushing to `main` runs `.github/workflows/deploy.yml`: it builds the site and uploads `.output/public` to Beget over SSH.
+- `rm: false` is intentional. `/nakladnye-kaspi/` is a separate app whose PHP API and hashed assets live only on the server; only its `index.html` is mirrored in `public/nakladnye-kaspi/`, so a deploy must merge, not replace.
+- Local SSH/SFTP to the hosting may be blocked before authentication. If so, use the GitHub Actions workflow instead of the interactive `scripts/deploy.js`.
+- Cloudflare injects a managed `robots.txt` that blocks GPTBot, ClaudeBot and other AI crawlers and adds an invalid `Content-Signal` directive. The origin `robots.txt` cannot override it; disable the managed file in Cloudflare if AI crawlers should be allowed.
