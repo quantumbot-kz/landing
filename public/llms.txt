@@ -7,8 +7,9 @@
 ## Docs
 
 - [Сайт](https://www.quantumbot.kz/): каспи бот для продавцов Kaspi.kz, тарифы, команда
-- [Настройка демпинга на Kaspi](https://www.quantumbot.kz/kaspi-bot/): минимальные цены, автоснижение, автоповышение и проверка настроек
+- [Каспи бот и демпинг](https://www.quantumbot.kz/kaspi-bot/): что такое каспи бот, как выбрать сервис, минимальные цены, автоснижение, автоповышение и проверка настроек
 - [Аналитика каспи](https://www.quantumbot.kz/analitika-kaspi/): товары и категории по всему Kaspi.kz, оценка спроса и конкуренции перед закупкой
+- [Накладные Kaspi в один PDF](https://www.quantumbot.kz/nakladnye-kaspi/): бесплатное объединение накладных Kaspi для печати
 - [Кабинет](https://app.quantumbot.kz/): вход и регистрация в сервисе
 - [Документация](https://docs.quantumbot.kz/): руководства по настройке и использованию
 - [Демо на YouTube](https://www.youtube.com/watch?v=gQkEWI9Cwuw): обзор интерфейса Quantum

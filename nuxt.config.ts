@@ -27,7 +27,8 @@ export default defineNuxtConfig({
     prerender: {
       routes: ['/kaspi-bot/', '/analitika-kaspi/'],
       // Slash variants share index.html; render each file only once.
-      ignore: [/^\/kaspi-bot$/, /^\/analitika-kaspi$/],
+      // /nakladnye-kaspi/ is a separate static app deployed alongside the landing.
+      ignore: [/^\/kaspi-bot$/, /^\/analitika-kaspi$/, /^\/nakladnye-kaspi\/?$/],
     },
   },
 

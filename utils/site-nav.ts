@@ -10,6 +10,7 @@ export const siteNavLinks = [
 
 /** SEO pillar pages linked from footer and related blocks. */
 export const sitePillarLinks = [
-  { href: '/kaspi-bot/', label: 'Настройка демпинга на Kaspi' },
+  { href: '/kaspi-bot/', label: 'Каспи бот и автоснижение' },
   { href: '/analitika-kaspi/', label: 'Аналитика каспи' },
+  { href: '/nakladnye-kaspi/', label: 'Накладные Kaspi в один PDF' },
 ] as const
